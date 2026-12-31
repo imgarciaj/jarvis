@@ -62,4 +62,6 @@ python hands_test.py
 python jarvis.py --test
 ```
 
-`voice_id.onnx` is the speaker part of Qwen3-TTS (Apache 2.0).
+## License
+
+[MIT](LICENSE), except `voice_id.onnx`: that is the speaker part of [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base), converted to ONNX, and stays under [Apache 2.0](voice_id.onnx.license.txt).
