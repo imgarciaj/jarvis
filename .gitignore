@@ -1,0 +1,15 @@
+# The user's own data: never upload
+about.md
+memory.json
+memory.new
+my_voice*.npz
+settings.json
+reminders/
+jarvis.log
+.said
+.stop
+
+# Sounds made while running, and voice samples
+*.wav
+
+__pycache__/
